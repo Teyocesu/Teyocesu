@@ -8,6 +8,8 @@
   <a href="https://github.com/Teyocesu"><img src="https://img.shields.io/badge/GitHub-Teyocesu-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
 </p>
 
+<p>If one of my projects helped you, you can <a href="https://ko-fi.com/teyocesu">support my work on Ko-fi</a>.</p>
+
 </div>
 
 ---
